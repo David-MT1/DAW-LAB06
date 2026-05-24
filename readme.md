@@ -103,19 +103,3 @@ CREATE TABLE appointments(
   modified_id INTEGER
 );
 ```
-
----
-
-## Implementación en Supabase
-
-1. Crear proyecto en [supabase.com](https://supabase.com)
-2. Ir a **SQL Editor**
-3. Pegar el SQL en el orden correcto
-4. Ejecutar con **Run**
-5. Verificar tablas en **Table Editor**
-
----
-
-## Autor
-Laboratorio de Desarrollo de Aplicaciones Web  
-Docente: Mc. Carlo Corrales D.
